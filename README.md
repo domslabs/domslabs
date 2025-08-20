@@ -2,7 +2,7 @@
 
 💻 **IT Support Analyst** with 10+ years of hands-on experience across schools, MSPs, and enterprise.  
 🔧 Currently levelling up my **homelab** → Windows Server, Active Directory, Microsoft 365, Intune, and security tooling.  
-🚀 Long-term goal: move deeper into **cloud & cybersecurity**, with a trainer/mentor twist.  
+🚀 Long-term goal: move deeper into **more Microsoft, cloud & cybersecurity**. 
 
 ---
 
@@ -26,14 +26,14 @@ I’m treating it like a portfolio — showing not just what I build, but how I 
 ---
 
 ## ⚡ Fun Facts
-- Started on a **Spectrum 48k** + dial-up modems → never looked back.  
+- Started on a **Spectrum 48k** + never looked back.  
 - Learned to code “back in the day” (still dabble with scripts & HTML/CSS).  
 - Running IT on a 10-year-old Dell Optiplex (homelab on hard mode).  
 
 ---
 
 ## 🌐 Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/dominicdaviescodes/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/domdavies/)  
 - 📝 Blog coming soon (thinking: **homelabjournal.co.uk** 🤔)  
 
 ---
